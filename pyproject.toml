@@ -1,0 +1,17 @@
+[project]
+name = "casadi-goddard"
+version = "0.1.0"
+description = "Trajectory optimization examples using CasADi + IPOPT (LGL pseudospectral method)"
+requires-python = ">=3.10"
+dependencies = [
+    "casadi>=3.6",
+    "numpy",
+    "matplotlib",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = [
+    "flake8",
+    "ipython",
+]
